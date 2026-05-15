@@ -1,0 +1,14 @@
+services:
+  recetas:
+    build: .
+    ports:
+      - "3000:3000"
+    volumes:
+      - recetas_data:/app/data
+    environment:
+      - PORT=3000
+      - DB_PATH=/app/data/recetas.sqlite
+
+volumes:
+  recetas_data:
+

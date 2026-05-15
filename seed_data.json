@@ -1,0 +1,2098 @@
+{
+  "insumos": [
+    {
+      "id": "1",
+      "nombre": "ALMENDRA",
+      "cantidad": 1000,
+      "unidad": "GRS",
+      "precio": 15900
+    },
+    {
+      "id": "2",
+      "nombre": "NUECES MARIPOSA",
+      "cantidad": 500,
+      "unidad": "GRS",
+      "precio": 8200
+    },
+    {
+      "id": "3",
+      "nombre": "MANÍ SIN SAL",
+      "cantidad": 1000,
+      "unidad": "GRS",
+      "precio": 4500
+    },
+    {
+      "id": "4",
+      "nombre": "MANÍ CON SAL",
+      "cantidad": 1000,
+      "unidad": "GRS",
+      "precio": 4650
+    },
+    {
+      "id": "5",
+      "nombre": "CRANBERRIES",
+      "cantidad": 200,
+      "unidad": "GRS",
+      "precio": 1750
+    },
+    {
+      "id": "6",
+      "nombre": "HARINA LINAZA",
+      "cantidad": 500,
+      "unidad": "GRS",
+      "precio": 2490
+    },
+    {
+      "id": "7",
+      "nombre": "COCO RALLADO",
+      "cantidad": 250,
+      "unidad": "GRS",
+      "precio": 1500
+    },
+    {
+      "id": "8",
+      "nombre": "CANELA EN RAMA",
+      "cantidad": 50,
+      "unidad": "GRS",
+      "precio": 2100
+    },
+    {
+      "id": "9",
+      "nombre": "FÉCULA MANDIOCA",
+      "cantidad": 1000,
+      "unidad": "GRS",
+      "precio": 4590
+    },
+    {
+      "id": "10",
+      "nombre": "HARINA ARROZ",
+      "cantidad": 1000,
+      "unidad": "GRS",
+      "precio": 2990
+    },
+    {
+      "id": "11",
+      "nombre": "FÉCULA MAICENA",
+      "cantidad": 1000,
+      "unidad": "GRS",
+      "precio": 3200
+    },
+    {
+      "id": "12",
+      "nombre": "HARINA MAÍZ",
+      "cantidad": 1000,
+      "unidad": "GRS",
+      "precio": 3500
+    },
+    {
+      "id": "13",
+      "nombre": "HARINA CHUÑO",
+      "cantidad": 1000,
+      "unidad": "GRS",
+      "precio": 4390
+    },
+    {
+      "id": "14",
+      "nombre": "AVENA",
+      "cantidad": 1000,
+      "unidad": "GRS",
+      "precio": 6600
+    },
+    {
+      "id": "15",
+      "nombre": "POLVOS DE HORNEAR",
+      "cantidad": 397,
+      "unidad": "GRS",
+      "precio": 4800
+    },
+    {
+      "id": "16",
+      "nombre": "GELATINA EN POLVO",
+      "cantidad": 100,
+      "unidad": "GRS",
+      "precio": 1950
+    },
+    {
+      "id": "17",
+      "nombre": "CACAO EN POLVO",
+      "cantidad": 500,
+      "unidad": "GRS",
+      "precio": 9999
+    },
+    {
+      "id": "18",
+      "nombre": "GOMA XANTANA",
+      "cantidad": 50,
+      "unidad": "GRS",
+      "precio": 3340
+    },
+    {
+      "id": "19",
+      "nombre": "PSYLLIUM",
+      "cantidad": 200,
+      "unidad": "GRS",
+      "precio": 9900
+    },
+    {
+      "id": "20",
+      "nombre": "ALULOSA",
+      "cantidad": 500,
+      "unidad": "GRS",
+      "precio": 7000
+    },
+    {
+      "id": "21",
+      "nombre": "BICARBONATO",
+      "cantidad": 454,
+      "unidad": "GRS",
+      "precio": 5100
+    },
+    {
+      "id": "22",
+      "nombre": "MIEL",
+      "cantidad": 500,
+      "unidad": "GRS",
+      "precio": 6970
+    },
+    {
+      "id": "23",
+      "nombre": "ACEITE DE COCO",
+      "cantidad": 500,
+      "unidad": "GRS",
+      "precio": 9450
+    },
+    {
+      "id": "24",
+      "nombre": "HARINA ARROZ INTEGRAL",
+      "cantidad": 1000,
+      "unidad": "GRS",
+      "precio": 1900
+    },
+    {
+      "id": "25",
+      "nombre": "ARROZ INTEGRAL TUCAPEL",
+      "cantidad": 1000,
+      "unidad": "GRS",
+      "precio": 2450
+    },
+    {
+      "id": "26",
+      "nombre": "HARINA TRIGO SARRACENO",
+      "cantidad": 500,
+      "unidad": "GRS",
+      "precio": 5900
+    },
+    {
+      "id": "27",
+      "nombre": "CHOCOLATE 60% CACAO",
+      "cantidad": 1000,
+      "unidad": "GRS",
+      "precio": 16900
+    },
+    {
+      "id": "28",
+      "nombre": "CHOCOLATE SUCEDÁNEO",
+      "cantidad": 1000,
+      "unidad": "GRS",
+      "precio": 9229
+    },
+    {
+      "id": "29",
+      "nombre": "DÁTILES",
+      "cantidad": 200,
+      "unidad": "GRS",
+      "precio": 1500
+    },
+    {
+      "id": "30",
+      "nombre": "MANTEQUILLA DE MANÍ",
+      "cantidad": 300,
+      "unidad": "GRS",
+      "precio": 2500
+    },
+    {
+      "id": "31",
+      "nombre": "MANJAR DE COCO",
+      "cantidad": 200,
+      "unidad": "GRS",
+      "precio": 3456
+    },
+    {
+      "id": "32",
+      "nombre": "MARAVILLA (ACEITE)",
+      "cantidad": 250,
+      "unidad": "ML",
+      "precio": 950
+    },
+    {
+      "id": "33",
+      "nombre": "AVELLANAS",
+      "cantidad": 200,
+      "unidad": "GRS",
+      "precio": 4600
+    },
+    {
+      "id": "34",
+      "nombre": "LECHE NOT MILK",
+      "cantidad": 1000,
+      "unidad": "ML",
+      "precio": 2500
+    },
+    {
+      "id": "35",
+      "nombre": "LEVADURA SECA",
+      "cantidad": 225,
+      "unidad": "GRS",
+      "precio": 7150
+    },
+    {
+      "id": "36",
+      "nombre": "HARINA DE LINAZA",
+      "cantidad": 400,
+      "unidad": "GRS",
+      "precio": 2100
+    },
+    {
+      "id": "37",
+      "nombre": "GHEE",
+      "cantidad": 500,
+      "unidad": "GRS",
+      "precio": 8000
+    },
+    {
+      "id": "38",
+      "nombre": "VAINILLA LÍQUIDA",
+      "cantidad": 120,
+      "unidad": "ML",
+      "precio": 3990
+    },
+    {
+      "id": "39",
+      "nombre": "ACEITE NATURA",
+      "cantidad": 900,
+      "unidad": "ML",
+      "precio": 3569
+    },
+    {
+      "id": "40",
+      "nombre": "YOGURT DE COCO",
+      "cantidad": 115,
+      "unidad": "GRS",
+      "precio": 430
+    },
+    {
+      "id": "41",
+      "nombre": "GALLETA ECOVIDA",
+      "cantidad": 500,
+      "unidad": "GRS",
+      "precio": 2850
+    },
+    {
+      "id": "42",
+      "nombre": "QUESO CREMA",
+      "cantidad": 225,
+      "unidad": "GRS",
+      "precio": 2100
+    },
+    {
+      "id": "43",
+      "nombre": "MERMELADA ELINE",
+      "cantidad": 200,
+      "unidad": "GRS",
+      "precio": 1100
+    },
+    {
+      "id": "44",
+      "nombre": "AGAR AGAR",
+      "cantidad": 50,
+      "unidad": "GRS",
+      "precio": 3200
+    },
+    {
+      "id": "45",
+      "nombre": "QUESO CREMA VIOLIFE",
+      "cantidad": 500,
+      "unidad": "GRS",
+      "precio": 5890
+    },
+    {
+      "id": "46",
+      "nombre": "HUEVO",
+      "cantidad": 1,
+      "unidad": "UND",
+      "precio": 250
+    },
+    {
+      "id": "47",
+      "nombre": "POLVOS HORNEAR EL PUEBLO",
+      "cantidad": 100,
+      "unidad": "GRS",
+      "precio": 1110
+    },
+    {
+      "id": "48",
+      "nombre": "PURÉ DE LÚCUMA",
+      "cantidad": 500,
+      "unidad": "GRS",
+      "precio": 5490
+    },
+    {
+      "id": "49",
+      "nombre": "CREMA VILAY",
+      "cantidad": 1000,
+      "unidad": "ML",
+      "precio": 4190
+    },
+    {
+      "id": "50",
+      "nombre": "GHEE VEGETAL",
+      "cantidad": 1000,
+      "unidad": "GRS",
+      "precio": 5000
+    },
+    {
+      "id": "51",
+      "nombre": "TRIGO SARRACENO EL PUEBLO",
+      "cantidad": 500,
+      "unidad": "GRS",
+      "precio": 4700
+    },
+    {
+      "id": "52",
+      "nombre": "CANELA CARMENCITA",
+      "cantidad": 190,
+      "unidad": "GRS",
+      "precio": 4990
+    },
+    {
+      "id": "53",
+      "nombre": "CACAO POLVO EL PUEBLO",
+      "cantidad": 250,
+      "unidad": "GRS",
+      "precio": 2750
+    },
+    {
+      "id": "54",
+      "nombre": "ACEITE COCO MANARE",
+      "cantidad": 500,
+      "unidad": "GRS",
+      "precio": 9450
+    },
+    {
+      "id": "55",
+      "nombre": "CREMA 200ML",
+      "cantidad": 200,
+      "unidad": "ML",
+      "precio": 1300
+    },
+    {
+      "id": "56",
+      "nombre": "LECHE EN POLVO SOYA",
+      "cantidad": 250,
+      "unidad": "GRS",
+      "precio": 2650
+    },
+    {
+      "id": "57",
+      "nombre": "AGAVE MANARE",
+      "cantidad": 330,
+      "unidad": "GRS",
+      "precio": 5100
+    },
+    {
+      "id": "58",
+      "nombre": "HARINA DE COCO",
+      "cantidad": 400,
+      "unidad": "GRS",
+      "precio": 2890
+    },
+    {
+      "id": "59",
+      "nombre": "PALMITO EN RODAJA",
+      "cantidad": 400,
+      "unidad": "GRS",
+      "precio": 1550
+    },
+    {
+      "id": "60",
+      "nombre": "ACEITE OLIVA",
+      "cantidad": 250,
+      "unidad": "ML",
+      "precio": 4990
+    },
+    {
+      "id": "61",
+      "nombre": "AZÚCAR FLOR/GLASS",
+      "cantidad": 500,
+      "unidad": "GRS",
+      "precio": 500
+    },
+    {
+      "id": "62",
+      "nombre": "AZÚCAR COMÚN",
+      "cantidad": 500,
+      "unidad": "GRS",
+      "precio": 500
+    },
+    {
+      "id": "63",
+      "nombre": "VINAGRE BLANCO",
+      "cantidad": 500,
+      "unidad": "ML",
+      "precio": 300
+    },
+    {
+      "id": "64",
+      "nombre": "ZAPALLO",
+      "cantidad": 1000,
+      "unidad": "GRS",
+      "precio": 500
+    },
+    {
+      "id": "65",
+      "nombre": "ZANAHORIA",
+      "cantidad": 1000,
+      "unidad": "GRS",
+      "precio": 500
+    },
+    {
+      "id": "66",
+      "nombre": "LECHE CONDENSADA",
+      "cantidad": 397,
+      "unidad": "GRS",
+      "precio": 4500
+    },
+    {
+      "id": "67",
+      "nombre": "CREMA DE COCO",
+      "cantidad": 400,
+      "unidad": "ML",
+      "precio": 1300
+    },
+    {
+      "id": "68",
+      "nombre": "MANTEQUILLA",
+      "cantidad": 200,
+      "unidad": "GRS",
+      "precio": 1890
+    },
+    {
+      "id": "69",
+      "nombre": "JUGO NARANJA",
+      "cantidad": 1000,
+      "unidad": "ML",
+      "precio": 2000
+    },
+    {
+      "id": "70",
+      "nombre": "GELATINA SIN SABOR",
+      "cantidad": 40,
+      "unidad": "GRS",
+      "precio": 780
+    },
+    {
+      "id": "71",
+      "nombre": "VINO BLANCO",
+      "cantidad": 750,
+      "unidad": "ML",
+      "precio": 1500
+    },
+    {
+      "id": "72",
+      "nombre": "JAMON",
+      "cantidad": 200,
+      "unidad": "GRS",
+      "precio": 2490
+    },
+    {
+      "id": "73",
+      "nombre": "QUESO MANTECOSO",
+      "cantidad": 400,
+      "unidad": "GRS",
+      "precio": 2500
+    },
+    {
+      "id": "74",
+      "nombre": "FRUTA VARIADA",
+      "cantidad": 1000,
+      "unidad": "GRS",
+      "precio": 2000
+    },
+    {
+      "id": "75",
+      "nombre": "FRASCO 260 ML",
+      "cantidad": 1,
+      "unidad": "UND",
+      "precio": 345
+    },
+    {
+      "id": "76",
+      "nombre": "ENVASE TRIANGULAR",
+      "cantidad": 1,
+      "unidad": "UND",
+      "precio": 350
+    },
+    {
+      "id": "77",
+      "nombre": "CÚPULA CARTÓN",
+      "cantidad": 1,
+      "unidad": "UND",
+      "precio": 400
+    },
+    {
+      "id": "78",
+      "nombre": "BANDEJA CARTÓN + BLONDA",
+      "cantidad": 1,
+      "unidad": "UND",
+      "precio": 740
+    },
+    {
+      "id": "79",
+      "nombre": "PAPEL MANTEQUILLA",
+      "cantidad": 1,
+      "unidad": "UND",
+      "precio": 300
+    },
+    {
+      "id": "80",
+      "nombre": "BOLSA",
+      "cantidad": 1,
+      "unidad": "UND",
+      "precio": 100
+    },
+    {
+      "id": "81",
+      "nombre": "CAJA",
+      "cantidad": 1,
+      "unidad": "UND",
+      "precio": 500
+    }
+  ],
+  "compuestos": [],
+  "recetas": [
+    {
+      "id": "r1",
+      "nombre": "TRUFAS CON AVENA Y WHISKY",
+      "ingredientes": [
+        {
+          "insumoNombre": "CREMA 200ML",
+          "cantidad": 100
+        },
+        {
+          "insumoNombre": "CHOCOLATE 60% CACAO",
+          "cantidad": 150
+        },
+        {
+          "insumoNombre": "CHOCOLATE SUCEDÁNEO",
+          "cantidad": 150
+        },
+        {
+          "insumoNombre": "",
+          "cantidad": 0,
+          "hardcoded": 419
+        },
+        {
+          "insumoNombre": "AVENA",
+          "cantidad": 200
+        },
+        {
+          "insumoNombre": "CACAO EN POLVO",
+          "cantidad": 100
+        }
+      ],
+      "unidades": 17,
+      "labelUnidad": "trufa",
+      "margen": 15,
+      "ganancia": 50,
+      "notas": "Rinde ~17 trufas grandes"
+    },
+    {
+      "id": "r2",
+      "nombre": "PAN KETO PALMITO Y ALMENDRA",
+      "ingredientes": [
+        {
+          "insumoNombre": "PALMITO EN RODAJA",
+          "cantidad": 400
+        },
+        {
+          "insumoNombre": "ALMENDRA",
+          "cantidad": 200
+        },
+        {
+          "insumoNombre": "HARINA DE COCO",
+          "cantidad": 20
+        },
+        {
+          "insumoNombre": "HUEVO",
+          "cantidad": 3
+        },
+        {
+          "insumoNombre": "PSYLLIUM",
+          "cantidad": 15
+        },
+        {
+          "insumoNombre": "ACEITE OLIVA",
+          "cantidad": 20
+        },
+        {
+          "insumoNombre": "POLVOS DE HORNEAR",
+          "cantidad": 5
+        }
+      ],
+      "unidades": 1,
+      "labelUnidad": "unidad",
+      "margen": 15,
+      "ganancia": 50,
+      "notas": ""
+    },
+    {
+      "id": "r3",
+      "nombre": "BOMBONES DE AVELLANA Y ALMENDRA",
+      "ingredientes": [
+        {
+          "insumoNombre": "ALMENDRA",
+          "cantidad": 120
+        },
+        {
+          "insumoNombre": "AVELLANAS",
+          "cantidad": 120
+        },
+        {
+          "insumoNombre": "CHOCOLATE 60% CACAO",
+          "cantidad": 150
+        },
+        {
+          "insumoNombre": "CHOCOLATE SUCEDÁNEO",
+          "cantidad": 160
+        }
+      ],
+      "unidades": 1,
+      "labelUnidad": "bombón",
+      "margen": 15,
+      "ganancia": 50,
+      "notas": ""
+    },
+    {
+      "id": "r4",
+      "nombre": "ALFAJOR DE MANJAR DE COCO",
+      "ingredientes": [
+        {
+          "insumoNombre": "ALULOSA",
+          "cantidad": 60
+        },
+        {
+          "insumoNombre": "MIEL",
+          "cantidad": 20
+        },
+        {
+          "insumoNombre": "ACEITE DE COCO",
+          "cantidad": 60
+        },
+        {
+          "insumoNombre": "HUEVO",
+          "cantidad": 1
+        },
+        {
+          "insumoNombre": "HARINA ARROZ",
+          "cantidad": 125
+        },
+        {
+          "insumoNombre": "HARINA TRIGO SARRACENO",
+          "cantidad": 25
+        },
+        {
+          "insumoNombre": "CACAO EN POLVO",
+          "cantidad": 10
+        },
+        {
+          "insumoNombre": "POLVOS DE HORNEAR",
+          "cantidad": 10
+        },
+        {
+          "insumoNombre": "GOMA XANTANA",
+          "cantidad": 2
+        },
+        {
+          "insumoNombre": "CHOCOLATE 60% CACAO",
+          "cantidad": 100
+        },
+        {
+          "insumoNombre": "CHOCOLATE SUCEDÁNEO",
+          "cantidad": 200
+        },
+        {
+          "insumoNombre": "MANJAR DE COCO",
+          "cantidad": 150
+        }
+      ],
+      "unidades": 1,
+      "labelUnidad": "alfajor",
+      "margen": 15,
+      "ganancia": 50,
+      "notas": ""
+    },
+    {
+      "id": "r5",
+      "nombre": "MANJAR DE COCO",
+      "ingredientes": [
+        {
+          "insumoNombre": "FRASCO 260 ML",
+          "cantidad": 1
+        },
+        {
+          "insumoNombre": "COCO RALLADO",
+          "cantidad": 200
+        },
+        {
+          "insumoNombre": "ALULOSA",
+          "cantidad": 125
+        },
+        {
+          "insumoNombre": "BICARBONATO",
+          "cantidad": 5
+        }
+      ],
+      "unidades": 1,
+      "labelUnidad": "unidad",
+      "margen": 15,
+      "ganancia": 50,
+      "notas": ""
+    },
+    {
+      "id": "r6",
+      "nombre": "SNICKERS (VERSIÓN SIN SOYA)",
+      "ingredientes": [
+        {
+          "insumoNombre": "DÁTILES",
+          "cantidad": 65
+        },
+        {
+          "insumoNombre": "AVENA",
+          "cantidad": 35
+        },
+        {
+          "insumoNombre": "MANÍ SIN SAL",
+          "cantidad": 100
+        },
+        {
+          "insumoNombre": "ALMENDRA",
+          "cantidad": 40
+        },
+        {
+          "insumoNombre": "MANTEQUILLA DE MANÍ",
+          "cantidad": 100
+        },
+        {
+          "insumoNombre": "MANJAR DE COCO",
+          "cantidad": 80
+        },
+        {
+          "insumoNombre": "CHOCOLATE 60% CACAO",
+          "cantidad": 150
+        },
+        {
+          "insumoNombre": "CHOCOLATE SUCEDÁNEO",
+          "cantidad": 150
+        }
+      ],
+      "unidades": 1,
+      "labelUnidad": "snicker",
+      "margen": 15,
+      "ganancia": 50,
+      "notas": ""
+    },
+    {
+      "id": "r7",
+      "nombre": "CHOCOLATES CON BERRIES Y NUEZ",
+      "ingredientes": [
+        {
+          "insumoNombre": "CHOCOLATE SUCEDÁNEO",
+          "cantidad": 100
+        },
+        {
+          "insumoNombre": "CHOCOLATE 60% CACAO",
+          "cantidad": 100
+        },
+        {
+          "insumoNombre": "",
+          "cantidad": 480,
+          "hardcoded": 480
+        },
+        {
+          "insumoNombre": "NUECES MARIPOSA",
+          "cantidad": 50
+        }
+      ],
+      "unidades": 1,
+      "labelUnidad": "chocolate",
+      "margen": 15,
+      "ganancia": 50,
+      "notas": ""
+    },
+    {
+      "id": "r8",
+      "nombre": "CINNAMON ROLLS (ROLLITOS DE CANELA)",
+      "ingredientes": [
+        {
+          "insumoNombre": "LECHE NOT MILK",
+          "cantidad": 180
+        },
+        {
+          "insumoNombre": "ALULOSA",
+          "cantidad": 100
+        },
+        {
+          "insumoNombre": "LEVADURA SECA",
+          "cantidad": 10
+        },
+        {
+          "insumoNombre": "HARINA ARROZ",
+          "cantidad": 225
+        },
+        {
+          "insumoNombre": "FÉCULA MANDIOCA",
+          "cantidad": 100
+        },
+        {
+          "insumoNombre": "HARINA LINAZA",
+          "cantidad": 20
+        },
+        {
+          "insumoNombre": "GOMA XANTANA",
+          "cantidad": 15
+        },
+        {
+          "insumoNombre": "POLVOS DE HORNEAR",
+          "cantidad": 10
+        },
+        {
+          "insumoNombre": "GHEE",
+          "cantidad": 60
+        },
+        {
+          "insumoNombre": "HUEVO",
+          "cantidad": 1
+        },
+        {
+          "insumoNombre": "HUEVO",
+          "cantidad": 1
+        },
+        {
+          "insumoNombre": "ALULOSA",
+          "cantidad": 50
+        },
+        {
+          "insumoNombre": "CANELA EN RAMA",
+          "cantidad": 15
+        },
+        {
+          "insumoNombre": "VAINILLA LÍQUIDA",
+          "cantidad": 5
+        },
+        {
+          "insumoNombre": "GHEE",
+          "cantidad": 60
+        },
+        {
+          "insumoNombre": "ALULOSA",
+          "cantidad": 50
+        },
+        {
+          "insumoNombre": "FÉCULA MAICENA",
+          "cantidad": 50
+        },
+        {
+          "insumoNombre": "LECHE NOT MILK",
+          "cantidad": 50
+        },
+        {
+          "insumoNombre": "NUECES MARIPOSA",
+          "cantidad": 50
+        }
+      ],
+      "unidades": 1,
+      "labelUnidad": "roll",
+      "margen": 15,
+      "ganancia": 50,
+      "notas": ""
+    },
+    {
+      "id": "r9",
+      "nombre": "GALLETAS CHIP DE CHOCOLATE",
+      "ingredientes": [
+        {
+          "insumoNombre": "CHOCOLATE SUCEDÁNEO",
+          "cantidad": 140
+        },
+        {
+          "insumoNombre": "GHEE",
+          "cantidad": 25
+        },
+        {
+          "insumoNombre": "HUEVO",
+          "cantidad": 1
+        },
+        {
+          "insumoNombre": "ALULOSA",
+          "cantidad": 100
+        },
+        {
+          "insumoNombre": "VAINILLA LÍQUIDA",
+          "cantidad": 10
+        },
+        {
+          "insumoNombre": "HARINA ARROZ",
+          "cantidad": 220
+        },
+        {
+          "insumoNombre": "BICARBONATO",
+          "cantidad": 5
+        },
+        {
+          "insumoNombre": "POLVOS DE HORNEAR",
+          "cantidad": 5
+        }
+      ],
+      "unidades": 1,
+      "labelUnidad": "galleta",
+      "margen": 15,
+      "ganancia": 50,
+      "notas": ""
+    },
+    {
+      "id": "r10",
+      "nombre": "MUFFINS (8 UNIDADES)",
+      "ingredientes": [
+        {
+          "insumoNombre": "HARINA ARROZ",
+          "cantidad": 280
+        },
+        {
+          "insumoNombre": "GOMA XANTANA",
+          "cantidad": 3
+        },
+        {
+          "insumoNombre": "POLVOS DE HORNEAR",
+          "cantidad": 15
+        },
+        {
+          "insumoNombre": "HUEVO",
+          "cantidad": 2
+        },
+        {
+          "insumoNombre": "ACEITE NATURA",
+          "cantidad": 80
+        },
+        {
+          "insumoNombre": "LECHE NOT MILK",
+          "cantidad": 40
+        },
+        {
+          "insumoNombre": "YOGURT DE COCO",
+          "cantidad": 230
+        },
+        {
+          "insumoNombre": "VAINILLA LÍQUIDA",
+          "cantidad": 5
+        },
+        {
+          "insumoNombre": "CHOCOLATE SUCEDÁNEO",
+          "cantidad": 100
+        },
+        {
+          "insumoNombre": "ALULOSA",
+          "cantidad": 75
+        }
+      ],
+      "unidades": 1,
+      "labelUnidad": "muffin",
+      "margen": 15,
+      "ganancia": 50,
+      "notas": ""
+    },
+    {
+      "id": "r11",
+      "nombre": "MUFFINS KETO (6 UNIDADES)",
+      "ingredientes": [
+        {
+          "insumoNombre": "ALMENDRA",
+          "cantidad": 145
+        },
+        {
+          "insumoNombre": "LECHE NOT MILK",
+          "cantidad": 90
+        },
+        {
+          "insumoNombre": "ALULOSA",
+          "cantidad": 25
+        },
+        {
+          "insumoNombre": "HUEVO",
+          "cantidad": 1
+        },
+        {
+          "insumoNombre": "CHOCOLATE SUCEDÁNEO",
+          "cantidad": 50
+        },
+        {
+          "insumoNombre": "POLVOS DE HORNEAR",
+          "cantidad": 2
+        },
+        {
+          "insumoNombre": "VAINILLA LÍQUIDA",
+          "cantidad": 10
+        }
+      ],
+      "unidades": 1,
+      "labelUnidad": "muffin",
+      "margen": 15,
+      "ganancia": 50,
+      "notas": ""
+    },
+    {
+      "id": "r12",
+      "nombre": "NUTELLA VEGANA (4 FRASCOS)",
+      "ingredientes": [
+        {
+          "insumoNombre": "AVELLANAS",
+          "cantidad": 150
+        },
+        {
+          "insumoNombre": "ALULOSA",
+          "cantidad": 75
+        },
+        {
+          "insumoNombre": "CHOCOLATE 60% CACAO",
+          "cantidad": 150
+        },
+        {
+          "insumoNombre": "CHOCOLATE SUCEDÁNEO",
+          "cantidad": 150
+        },
+        {
+          "insumoNombre": "LECHE NOT MILK",
+          "cantidad": 200
+        },
+        {
+          "insumoNombre": "ACEITE NATURA",
+          "cantidad": 150
+        },
+        {
+          "insumoNombre": "FRASCO 260 ML",
+          "cantidad": 4
+        }
+      ],
+      "unidades": 1,
+      "labelUnidad": "frasco",
+      "margen": 15,
+      "ganancia": 50,
+      "notas": ""
+    },
+    {
+      "id": "r13",
+      "nombre": "TARTA DE QUESO AL LIMÓN",
+      "ingredientes": [
+        {
+          "insumoNombre": "ALULOSA",
+          "cantidad": 70
+        },
+        {
+          "insumoNombre": "ALMENDRA",
+          "cantidad": 150
+        },
+        {
+          "insumoNombre": "GHEE VEGETAL",
+          "cantidad": 80
+        },
+        {
+          "insumoNombre": "ACEITE DE COCO",
+          "cantidad": 60
+        },
+        {
+          "insumoNombre": "AGAR AGAR",
+          "cantidad": 10
+        },
+        {
+          "insumoNombre": "QUESO CREMA VIOLIFE",
+          "cantidad": 400
+        },
+        {
+          "insumoNombre": "",
+          "cantidad": 400,
+          "hardcoded": 400
+        },
+        {
+          "insumoNombre": "MERMELADA ELINE",
+          "cantidad": 200
+        },
+        {
+          "insumoNombre": "ENVASE TRIANGULAR",
+          "cantidad": 1
+        }
+      ],
+      "unidades": 1,
+      "labelUnidad": "unidad",
+      "margen": 15,
+      "ganancia": 50,
+      "notas": ""
+    },
+    {
+      "id": "r14",
+      "nombre": "MANTEQUILLA DE MANÍ",
+      "ingredientes": [
+        {
+          "insumoNombre": "MANÍ SIN SAL",
+          "cantidad": 150
+        },
+        {
+          "insumoNombre": "MANÍ CON SAL",
+          "cantidad": 150
+        },
+        {
+          "insumoNombre": "ACEITE DE COCO",
+          "cantidad": 30
+        },
+        {
+          "insumoNombre": "FRASCO 260 ML",
+          "cantidad": 1
+        }
+      ],
+      "unidades": 1,
+      "labelUnidad": "unidad",
+      "margen": 15,
+      "ganancia": 50,
+      "notas": ""
+    },
+    {
+      "id": "r15",
+      "nombre": "QUEQUE ZANAHORIA Y NUEZ",
+      "ingredientes": [
+        {
+          "insumoNombre": "ZANAHORIA",
+          "cantidad": 450
+        },
+        {
+          "insumoNombre": "NUECES MARIPOSA",
+          "cantidad": 60
+        },
+        {
+          "insumoNombre": "HUEVO",
+          "cantidad": 3
+        },
+        {
+          "insumoNombre": "ALULOSA",
+          "cantidad": 130
+        },
+        {
+          "insumoNombre": "ACEITE NATURA",
+          "cantidad": 75
+        },
+        {
+          "insumoNombre": "CANELA EN RAMA",
+          "cantidad": 5
+        },
+        {
+          "insumoNombre": "HARINA ARROZ",
+          "cantidad": 70
+        },
+        {
+          "insumoNombre": "FÉCULA MAICENA",
+          "cantidad": 120
+        },
+        {
+          "insumoNombre": "POLVOS DE HORNEAR",
+          "cantidad": 10
+        },
+        {
+          "insumoNombre": "CÚPULA CARTÓN",
+          "cantidad": 1
+        }
+      ],
+      "unidades": 1,
+      "labelUnidad": "unidad",
+      "margen": 15,
+      "ganancia": 50,
+      "notas": ""
+    },
+    {
+      "id": "r16",
+      "nombre": "TORTA HELADA MERENGUE LÚCUMA",
+      "ingredientes": [
+        {
+          "insumoNombre": "HUEVO",
+          "cantidad": 6
+        },
+        {
+          "insumoNombre": "ALULOSA",
+          "cantidad": 120
+        },
+        {
+          "insumoNombre": "PURÉ DE LÚCUMA",
+          "cantidad": 400
+        },
+        {
+          "insumoNombre": "CREMA VILAY",
+          "cantidad": 600
+        },
+        {
+          "insumoNombre": "ALULOSA",
+          "cantidad": 100
+        },
+        {
+          "insumoNombre": "CÚPULA CARTÓN",
+          "cantidad": 1
+        },
+        {
+          "insumoNombre": "CHOCOLATE SUCEDÁNEO",
+          "cantidad": 100
+        }
+      ],
+      "unidades": 1,
+      "labelUnidad": "unidad",
+      "margen": 15,
+      "ganancia": 50,
+      "notas": ""
+    },
+    {
+      "id": "r17",
+      "nombre": "BROWNIE",
+      "ingredientes": [
+        {
+          "insumoNombre": "NUECES MARIPOSA",
+          "cantidad": 150
+        },
+        {
+          "insumoNombre": "CHOCOLATE SUCEDÁNEO",
+          "cantidad": 110
+        },
+        {
+          "insumoNombre": "CHOCOLATE 60% CACAO",
+          "cantidad": 40
+        },
+        {
+          "insumoNombre": "ALULOSA",
+          "cantidad": 75
+        },
+        {
+          "insumoNombre": "HUEVO",
+          "cantidad": 2
+        },
+        {
+          "insumoNombre": "GHEE VEGETAL",
+          "cantidad": 100
+        },
+        {
+          "insumoNombre": "HARINA ARROZ",
+          "cantidad": 70
+        },
+        {
+          "insumoNombre": "POLVOS DE HORNEAR",
+          "cantidad": 10
+        },
+        {
+          "insumoNombre": "BANDEJA CARTÓN + BLONDA",
+          "cantidad": 1
+        },
+        {
+          "insumoNombre": "PAPEL MANTEQUILLA",
+          "cantidad": 1
+        }
+      ],
+      "unidades": 1,
+      "labelUnidad": "unidad",
+      "margen": 15,
+      "ganancia": 50,
+      "notas": ""
+    },
+    {
+      "id": "r18",
+      "nombre": "PAN MOLDE CON/SIN SEMILLAS",
+      "ingredientes": [
+        {
+          "insumoNombre": "MIEL",
+          "cantidad": 20
+        },
+        {
+          "insumoNombre": "LEVADURA SECA",
+          "cantidad": 20
+        },
+        {
+          "insumoNombre": "HARINA ARROZ INTEGRAL",
+          "cantidad": 250
+        },
+        {
+          "insumoNombre": "FÉCULA MANDIOCA",
+          "cantidad": 100
+        },
+        {
+          "insumoNombre": "HARINA TRIGO SARRACENO",
+          "cantidad": 120
+        },
+        {
+          "insumoNombre": "ACEITE NATURA",
+          "cantidad": 30
+        },
+        {
+          "insumoNombre": "GOMA XANTANA",
+          "cantidad": 10
+        },
+        {
+          "insumoNombre": "HUEVO",
+          "cantidad": 1
+        }
+      ],
+      "unidades": 1,
+      "labelUnidad": "unidad",
+      "margen": 15,
+      "ganancia": 50,
+      "notas": ""
+    },
+    {
+      "id": "r19",
+      "nombre": "GALLETAS NAVIDEÑAS",
+      "ingredientes": [
+        {
+          "insumoNombre": "ACEITE DE COCO",
+          "cantidad": 100
+        },
+        {
+          "insumoNombre": "ALULOSA",
+          "cantidad": 40
+        },
+        {
+          "insumoNombre": "MIEL",
+          "cantidad": 50
+        },
+        {
+          "insumoNombre": "HUEVO",
+          "cantidad": 1
+        },
+        {
+          "insumoNombre": "HARINA ARROZ",
+          "cantidad": 300
+        },
+        {
+          "insumoNombre": "GOMA XANTANA",
+          "cantidad": 5
+        },
+        {
+          "insumoNombre": "CANELA EN RAMA",
+          "cantidad": 5
+        },
+        {
+          "insumoNombre": "",
+          "cantidad": 50,
+          "hardcoded": 50
+        },
+        {
+          "insumoNombre": "",
+          "cantidad": 2000,
+          "hardcoded": 2000
+        }
+      ],
+      "unidades": 1,
+      "labelUnidad": "galleta",
+      "margen": 15,
+      "ganancia": 50,
+      "notas": ""
+    },
+    {
+      "id": "r20",
+      "nombre": "GOMITAS (30-110 UNIDADES)",
+      "ingredientes": [
+        {
+          "insumoNombre": "GELATINA SIN SABOR",
+          "cantidad": 15
+        },
+        {
+          "insumoNombre": "JUGO NARANJA",
+          "cantidad": 250
+        },
+        {
+          "insumoNombre": "AGAVE MANARE",
+          "cantidad": 10
+        }
+      ],
+      "unidades": 1,
+      "labelUnidad": "gomita (molde grande)",
+      "margen": 15,
+      "ganancia": 50,
+      "notas": ""
+    },
+    {
+      "id": "r21",
+      "nombre": "BRAZO DE REINA CON PASTELERA",
+      "ingredientes": [
+        {
+          "insumoNombre": "HUEVO",
+          "cantidad": 4
+        },
+        {
+          "insumoNombre": "ALULOSA",
+          "cantidad": 70
+        },
+        {
+          "insumoNombre": "HARINA ARROZ",
+          "cantidad": 120
+        },
+        {
+          "insumoNombre": "CREMA VILAY",
+          "cantidad": 500
+        },
+        {
+          "insumoNombre": "MANJAR DE COCO",
+          "cantidad": 200
+        }
+      ],
+      "unidades": 1,
+      "labelUnidad": "unidad",
+      "margen": 15,
+      "ganancia": 50,
+      "notas": ""
+    },
+    {
+      "id": "r22",
+      "nombre": "SOPAIPILLAS",
+      "ingredientes": [
+        {
+          "insumoNombre": "ZAPALLO",
+          "cantidad": 330
+        },
+        {
+          "insumoNombre": "HARINA ARROZ",
+          "cantidad": 370
+        },
+        {
+          "insumoNombre": "GOMA XANTANA",
+          "cantidad": 5
+        },
+        {
+          "insumoNombre": "ACEITE NATURA",
+          "cantidad": 20
+        },
+        {
+          "insumoNombre": "POLVOS DE HORNEAR",
+          "cantidad": 10
+        }
+      ],
+      "unidades": 1,
+      "labelUnidad": "sopaipilla",
+      "margen": 15,
+      "ganancia": 50,
+      "notas": ""
+    },
+    {
+      "id": "r23",
+      "nombre": "EMPANADAS DE PINO",
+      "ingredientes": [
+        {
+          "insumoNombre": "FÉCULA MANDIOCA",
+          "cantidad": 100
+        },
+        {
+          "insumoNombre": "FÉCULA MAICENA",
+          "cantidad": 100
+        },
+        {
+          "insumoNombre": "HARINA ARROZ",
+          "cantidad": 25
+        },
+        {
+          "insumoNombre": "HARINA TRIGO SARRACENO",
+          "cantidad": 25
+        },
+        {
+          "insumoNombre": "LECHE EN POLVO SOYA",
+          "cantidad": 50
+        },
+        {
+          "insumoNombre": "GOMA XANTANA",
+          "cantidad": 15
+        },
+        {
+          "insumoNombre": "HUEVO",
+          "cantidad": 3
+        },
+        {
+          "insumoNombre": "ACEITE NATURA",
+          "cantidad": 30
+        },
+        {
+          "insumoNombre": "",
+          "cantidad": 10504,
+          "hardcoded": 10504
+        }
+      ],
+      "unidades": 1,
+      "labelUnidad": "empanada",
+      "margen": 15,
+      "ganancia": 50,
+      "notas": ""
+    },
+    {
+      "id": "r24",
+      "nombre": "EMPANADAS NAPOLITANA",
+      "ingredientes": [
+        {
+          "insumoNombre": "",
+          "cantidad": 3414,
+          "hardcoded": 3414
+        },
+        {
+          "insumoNombre": "QUESO MANTECOSO",
+          "cantidad": 350
+        },
+        {
+          "insumoNombre": "JAMON",
+          "cantidad": 200
+        },
+        {
+          "insumoNombre": "",
+          "cantidad": 300,
+          "hardcoded": 300
+        }
+      ],
+      "unidades": 1,
+      "labelUnidad": "empanada",
+      "margen": 15,
+      "ganancia": 50,
+      "notas": ""
+    },
+    {
+      "id": "r25",
+      "nombre": "CREMA PASTELERA (500 GRS)",
+      "ingredientes": [
+        {
+          "insumoNombre": "LECHE NOT MILK",
+          "cantidad": 500
+        },
+        {
+          "insumoNombre": "FÉCULA MAICENA",
+          "cantidad": 50
+        },
+        {
+          "insumoNombre": "HUEVO",
+          "cantidad": 2
+        },
+        {
+          "insumoNombre": "HUEVO",
+          "cantidad": 2
+        },
+        {
+          "insumoNombre": "VAINILLA LÍQUIDA",
+          "cantidad": 10
+        },
+        {
+          "insumoNombre": "ALULOSA",
+          "cantidad": 70
+        }
+      ],
+      "unidades": 1,
+      "labelUnidad": "unidad",
+      "margen": 15,
+      "ganancia": 50,
+      "notas": ""
+    },
+    {
+      "id": "r26",
+      "nombre": "QUEQUE VAINILLA Y CHOCOLATE",
+      "ingredientes": [
+        {
+          "insumoNombre": "ACEITE NATURA",
+          "cantidad": 80
+        },
+        {
+          "insumoNombre": "ALULOSA",
+          "cantidad": 100
+        },
+        {
+          "insumoNombre": "VAINILLA LÍQUIDA",
+          "cantidad": 5
+        },
+        {
+          "insumoNombre": "HARINA ARROZ",
+          "cantidad": 200
+        },
+        {
+          "insumoNombre": "YOGURT DE COCO",
+          "cantidad": 115
+        },
+        {
+          "insumoNombre": "POLVOS DE HORNEAR",
+          "cantidad": 15
+        },
+        {
+          "insumoNombre": "CACAO EN POLVO",
+          "cantidad": 10
+        },
+        {
+          "insumoNombre": "HUEVO",
+          "cantidad": 3
+        },
+        {
+          "insumoNombre": "CÚPULA CARTÓN",
+          "cantidad": 1
+        }
+      ],
+      "unidades": 1,
+      "labelUnidad": "unidad",
+      "margen": 15,
+      "ganancia": 50,
+      "notas": ""
+    },
+    {
+      "id": "r27",
+      "nombre": "GANCITO (12 UNIDADES)",
+      "ingredientes": [
+        {
+          "insumoNombre": "HUEVO",
+          "cantidad": 4
+        },
+        {
+          "insumoNombre": "ALULOSA",
+          "cantidad": 50
+        },
+        {
+          "insumoNombre": "HARINA ARROZ",
+          "cantidad": 120
+        },
+        {
+          "insumoNombre": "ACEITE DE COCO",
+          "cantidad": 75
+        },
+        {
+          "insumoNombre": "CREMA 200ML",
+          "cantidad": 60
+        },
+        {
+          "insumoNombre": "VAINILLA LÍQUIDA",
+          "cantidad": 5
+        },
+        {
+          "insumoNombre": "ALULOSA",
+          "cantidad": 80
+        },
+        {
+          "insumoNombre": "MERMELADA ELINE",
+          "cantidad": 100
+        },
+        {
+          "insumoNombre": "CHOCOLATE 60% CACAO",
+          "cantidad": 150
+        },
+        {
+          "insumoNombre": "CHOCOLATE SUCEDÁNEO",
+          "cantidad": 150
+        }
+      ],
+      "unidades": 1,
+      "labelUnidad": "gancito",
+      "margen": 15,
+      "ganancia": 50,
+      "notas": ""
+    },
+    {
+      "id": "r28",
+      "nombre": "TARTALETA DE FRUTAS",
+      "ingredientes": [
+        {
+          "insumoNombre": "HARINA ARROZ",
+          "cantidad": 200
+        },
+        {
+          "insumoNombre": "GOMA XANTANA",
+          "cantidad": 5
+        },
+        {
+          "insumoNombre": "GHEE VEGETAL",
+          "cantidad": 120
+        },
+        {
+          "insumoNombre": "ALULOSA",
+          "cantidad": 40
+        },
+        {
+          "insumoNombre": "HUEVO",
+          "cantidad": 1
+        },
+        {
+          "insumoNombre": "LECHE NOT MILK",
+          "cantidad": 500
+        },
+        {
+          "insumoNombre": "HUEVO",
+          "cantidad": 4
+        },
+        {
+          "insumoNombre": "FÉCULA MAICENA",
+          "cantidad": 50
+        },
+        {
+          "insumoNombre": "ALULOSA",
+          "cantidad": 90
+        },
+        {
+          "insumoNombre": "VAINILLA LÍQUIDA",
+          "cantidad": 10
+        },
+        {
+          "insumoNombre": "FRUTA VARIADA",
+          "cantidad": 400
+        },
+        {
+          "insumoNombre": "CÚPULA CARTÓN",
+          "cantidad": 1
+        }
+      ],
+      "unidades": 1,
+      "labelUnidad": "unidad",
+      "margen": 15,
+      "ganancia": 50,
+      "notas": ""
+    },
+    {
+      "id": "r29",
+      "nombre": "GALLETAS VIENESAS (28 UNIDADES)",
+      "ingredientes": [
+        {
+          "insumoNombre": "MANTEQUILLA",
+          "cantidad": 180
+        },
+        {
+          "insumoNombre": "ALULOSA",
+          "cantidad": 70
+        },
+        {
+          "insumoNombre": "VAINILLA LÍQUIDA",
+          "cantidad": 5
+        },
+        {
+          "insumoNombre": "HUEVO",
+          "cantidad": 1
+        },
+        {
+          "insumoNombre": "HARINA ARROZ",
+          "cantidad": 250
+        },
+        {
+          "insumoNombre": "GOMA XANTANA",
+          "cantidad": 3
+        },
+        {
+          "insumoNombre": "MERMELADA ELINE",
+          "cantidad": 100
+        },
+        {
+          "insumoNombre": "CHOCOLATE SUCEDÁNEO",
+          "cantidad": 50
+        },
+        {
+          "insumoNombre": "CHOCOLATE 60% CACAO",
+          "cantidad": 50
+        }
+      ],
+      "unidades": 1,
+      "labelUnidad": "galleta",
+      "margen": 15,
+      "ganancia": 50,
+      "notas": ""
+    },
+    {
+      "id": "r30",
+      "nombre": "PAN MOLDE VEGANO",
+      "ingredientes": [
+        {
+          "insumoNombre": "LEVADURA SECA",
+          "cantidad": 10
+        },
+        {
+          "insumoNombre": "ACEITE NATURA",
+          "cantidad": 10
+        },
+        {
+          "insumoNombre": "HARINA ARROZ",
+          "cantidad": 220
+        },
+        {
+          "insumoNombre": "HARINA TRIGO SARRACENO",
+          "cantidad": 100
+        },
+        {
+          "insumoNombre": "GOMA XANTANA",
+          "cantidad": 8
+        }
+      ],
+      "unidades": 1,
+      "labelUnidad": "unidad",
+      "margen": 15,
+      "ganancia": 50,
+      "notas": ""
+    },
+    {
+      "id": "r31",
+      "nombre": "QUEQUE PASTELERA",
+      "ingredientes": [
+        {
+          "insumoNombre": "HUEVO",
+          "cantidad": 2
+        },
+        {
+          "insumoNombre": "AZÚCAR COMÚN",
+          "cantidad": 50
+        },
+        {
+          "insumoNombre": "LECHE NOT MILK",
+          "cantidad": 25
+        },
+        {
+          "insumoNombre": "GHEE VEGETAL",
+          "cantidad": 65
+        },
+        {
+          "insumoNombre": "HARINA ARROZ",
+          "cantidad": 160
+        },
+        {
+          "insumoNombre": "POLVOS DE HORNEAR",
+          "cantidad": 6
+        },
+        {
+          "insumoNombre": "GOMA XANTANA",
+          "cantidad": 0.5
+        },
+        {
+          "insumoNombre": "",
+          "cantidad": 4092,
+          "hardcoded": 4092
+        }
+      ],
+      "unidades": 1,
+      "labelUnidad": "unidad",
+      "margen": 15,
+      "ganancia": 50,
+      "notas": ""
+    },
+    {
+      "id": "r32",
+      "nombre": "QUEQUE MANDARINA",
+      "ingredientes": [
+        {
+          "insumoNombre": "ALULOSA",
+          "cantidad": 125
+        },
+        {
+          "insumoNombre": "",
+          "cantidad": 500,
+          "hardcoded": 500
+        },
+        {
+          "insumoNombre": "ACEITE NATURA",
+          "cantidad": 100
+        },
+        {
+          "insumoNombre": "YOGURT DE COCO",
+          "cantidad": 115
+        },
+        {
+          "insumoNombre": "HARINA ARROZ",
+          "cantidad": 250
+        },
+        {
+          "insumoNombre": "POLVOS DE HORNEAR",
+          "cantidad": 15
+        },
+        {
+          "insumoNombre": "AZÚCAR FLOR/GLASS",
+          "cantidad": 30
+        },
+        {
+          "insumoNombre": "CÚPULA CARTÓN",
+          "cantidad": 1
+        }
+      ],
+      "unidades": 1,
+      "labelUnidad": "unidad",
+      "margen": 15,
+      "ganancia": 50,
+      "notas": ""
+    },
+    {
+      "id": "r33",
+      "nombre": "MEZCLA 5 HARINAS (780 GRS)",
+      "ingredientes": [
+        {
+          "insumoNombre": "HARINA ARROZ",
+          "cantidad": 125
+        },
+        {
+          "insumoNombre": "HARINA ARROZ INTEGRAL",
+          "cantidad": 125
+        },
+        {
+          "insumoNombre": "FÉCULA MANDIOCA",
+          "cantidad": 250
+        },
+        {
+          "insumoNombre": "HARINA MAÍZ",
+          "cantidad": 250
+        },
+        {
+          "insumoNombre": "HARINA CHUÑO",
+          "cantidad": 30
+        }
+      ],
+      "unidades": 1,
+      "labelUnidad": "unidad",
+      "margen": 15,
+      "ganancia": 50,
+      "notas": ""
+    },
+    {
+      "id": "r34",
+      "nombre": "PIE DE LIMÓN KETO",
+      "ingredientes": [
+        {
+          "insumoNombre": "ALMENDRA",
+          "cantidad": 100
+        },
+        {
+          "insumoNombre": "HARINA DE COCO",
+          "cantidad": 100
+        },
+        {
+          "insumoNombre": "PSYLLIUM",
+          "cantidad": 10
+        },
+        {
+          "insumoNombre": "GHEE VEGETAL",
+          "cantidad": 100
+        },
+        {
+          "insumoNombre": "ALULOSA",
+          "cantidad": 20
+        },
+        {
+          "insumoNombre": "HUEVO",
+          "cantidad": 2
+        },
+        {
+          "insumoNombre": "",
+          "cantidad": 4500,
+          "hardcoded": 4500
+        },
+        {
+          "insumoNombre": "CREMA DE COCO",
+          "cantidad": 400
+        },
+        {
+          "insumoNombre": "",
+          "cantidad": 500,
+          "hardcoded": 500
+        },
+        {
+          "insumoNombre": "GELATINA SIN SABOR",
+          "cantidad": 12
+        },
+        {
+          "insumoNombre": "HUEVO",
+          "cantidad": 4
+        },
+        {
+          "insumoNombre": "ALULOSA",
+          "cantidad": 180
+        },
+        {
+          "insumoNombre": "CAJA",
+          "cantidad": 1
+        }
+      ],
+      "unidades": 1,
+      "labelUnidad": "unidad",
+      "margen": 15,
+      "ganancia": 50,
+      "notas": ""
+    },
+    {
+      "id": "r35",
+      "nombre": "MASAS DE EMPANADAS (12 UND)",
+      "ingredientes": [
+        {
+          "insumoNombre": "FÉCULA MANDIOCA",
+          "cantidad": 100
+        },
+        {
+          "insumoNombre": "FÉCULA MAICENA",
+          "cantidad": 100
+        },
+        {
+          "insumoNombre": "HARINA ARROZ",
+          "cantidad": 25
+        },
+        {
+          "insumoNombre": "HARINA TRIGO SARRACENO",
+          "cantidad": 25
+        },
+        {
+          "insumoNombre": "LECHE EN POLVO SOYA",
+          "cantidad": 50
+        },
+        {
+          "insumoNombre": "GOMA XANTANA",
+          "cantidad": 15
+        },
+        {
+          "insumoNombre": "HUEVO",
+          "cantidad": 3
+        },
+        {
+          "insumoNombre": "ACEITE NATURA",
+          "cantidad": 30
+        }
+      ],
+      "unidades": 1,
+      "labelUnidad": "masa de empanada",
+      "margen": 15,
+      "ganancia": 50,
+      "notas": ""
+    },
+    {
+      "id": "r36",
+      "nombre": "MASAS DE EMPANADAS (12 UND)",
+      "ingredientes": [
+        {
+          "insumoNombre": "FÉCULA MANDIOCA",
+          "cantidad": 240
+        },
+        {
+          "insumoNombre": "HARINA ARROZ",
+          "cantidad": 10
+        },
+        {
+          "insumoNombre": "HARINA TRIGO SARRACENO",
+          "cantidad": 5
+        },
+        {
+          "insumoNombre": "LECHE EN POLVO SOYA",
+          "cantidad": 10
+        },
+        {
+          "insumoNombre": "GOMA XANTANA",
+          "cantidad": 5
+        },
+        {
+          "insumoNombre": "HUEVO",
+          "cantidad": 1
+        },
+        {
+          "insumoNombre": "ACEITE NATURA",
+          "cantidad": 15
+        }
+      ],
+      "unidades": 1,
+      "labelUnidad": "masa de empanada",
+      "margen": 15,
+      "ganancia": 50,
+      "notas": ""
+    }
+  ]
+}
