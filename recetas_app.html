@@ -340,23 +340,23 @@
   <div class="sidebar" id="sidebar" aria-label="Menú">
     <div class="logo">RECETAS PRO 🧁</div>
     
-    <button class="nav-btn active" onclick="navigateTo('dashboard')">
+    <button class="nav-btn active" onclick="showPage('dashboard')">
       <span class="icon">📊</span> Resumen
     </button>
     
     <div class="nav-section">Insumos</div>
-    <button class="nav-btn" onclick="navigateTo('insumos')">
+    <button class="nav-btn" onclick="showPage('insumos')">
       <span class="icon">🧂</span> Insumos simples
     </button>
-    <button class="nav-btn" onclick="navigateTo('compuestos')">
+    <button class="nav-btn" onclick="showPage('compuestos')">
       <span class="icon">⚗️</span> Insumos compuestos
     </button>
     
     <div class="nav-section">Recetas</div>
-    <button class="nav-btn" onclick="navigateTo('recetas')">
+    <button class="nav-btn" onclick="showPage('recetas')">
       <span class="icon">🧁</span> Ver todas
     </button>
-    <button class="nav-btn" onclick="navigateTo('nueva-receta')">
+    <button class="nav-btn" onclick="showPage('nueva-receta')">
       <span class="icon">+</span> Nueva receta
     </button>
 
@@ -443,7 +443,7 @@
         </div>
         <div style="display:flex;gap:8px">
           <button class="btn btn-primary" id="btn-editar-receta">Editar receta</button>
-          <button class="back-btn" onclick="navigateTo('recetas')">← Volver</button>
+          <button class="back-btn" onclick="showPage('recetas')">← Volver</button>
         </div>
       </div>
 
@@ -630,66 +630,38 @@ const SEED_FALLBACK = {
 // ═══════════════════════════════════════════════════════
 // DATA LAYER
 // ═══════════════════════════════════════════════════════
-const API_DB_URL = '/api/db';
+const STORAGE_KEY = 'recetas_app_v1';
 
-function normalizeDbState(raw) {
-  const state = raw && typeof raw === 'object' ? raw : {};
-  return {
-    insumos: Array.isArray(state.insumos) ? state.insumos : [],
-    compuestos: Array.isArray(state.compuestos) ? state.compuestos : [],
-    recetas: Array.isArray(state.recetas) ? state.recetas : [],
-  };
-}
-
-async function loadData() {
+function loadData() {
   try {
-    const res = await fetch(API_DB_URL, { cache: 'no-store' });
-    if (!res.ok) throw new Error('load failed');
-    const data = await res.json();
-    return normalizeDbState(data);
-  } catch (e) {
-    return normalizeDbState(null);
-  }
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (raw) return JSON.parse(raw);
+  } catch (e) {}
+  return { insumos: [], compuestos: [], recetas: [] };
 }
 
-let _saveTimer = null;
-let _lastSaveErrorAt = 0;
 function saveData() {
-  if (_saveTimer) clearTimeout(_saveTimer);
-  _saveTimer = setTimeout(async () => {
-    try {
-      await fetch(API_DB_URL, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(DB),
-      });
-    } catch (e) {
-      const now = Date.now();
-      if (now - _lastSaveErrorAt > 6000) {
-        _lastSaveErrorAt = now;
-        toast('No se pudo guardar (sin conexión)');
-      }
-    }
-  }, 250);
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(DB));
 }
 
-let DB = normalizeDbState(null);
+let DB = loadData();
 
 async function initData() {
-  DB = await loadData();
-
   if (DB.insumos.length === 0 && DB.recetas.length === 0) {
     try {
       const res = await fetch('seed_data.json', { cache: 'no-store' });
       if (res.ok) {
-        DB = normalizeDbState(await res.json());
+        DB = await res.json();
       } else {
-        DB = JSON.parse(JSON.stringify(SEED_FALLBACK));
+        throw new Error('seed load failed');
       }
-    } catch (e) {
+    } catch (err) {
       DB = JSON.parse(JSON.stringify(SEED_FALLBACK));
     }
     saveData();
+    renderDashboard();
+  } else {
+    renderDashboard();
   }
 }
 
@@ -770,51 +742,7 @@ window.addEventListener('resize', () => {
   if (!isMobileSidebar()) closeSidebar();
 });
 
-function routePathFor(id, params = {}) {
-  if (id === 'dashboard') return '/dashboard';
-  if (id === 'insumos') return '/insumos';
-  if (id === 'compuestos') return '/compuestos';
-  if (id === 'recetas') return '/recetas';
-  if (id === 'nueva-receta') return params.id ? `/recetas/${encodeURIComponent(params.id)}/editar` : '/recetas/nueva';
-  if (id === 'detalle-receta') return params.id ? `/recetas/${encodeURIComponent(params.id)}` : '/recetas';
-  return '/dashboard';
-}
-
-function parseRoute() {
-  const path = (location.pathname || '/').replace(/\/+$/g, '') || '/';
-  const parts = path.replace(/^\/+/g, '').split('/').filter(Boolean);
-  if (parts.length === 0) return { id: 'dashboard', params: {} };
-
-  if (parts[0] === 'dashboard') return { id: 'dashboard', params: {} };
-  if (parts[0] === 'insumos') return { id: 'insumos', params: {} };
-  if (parts[0] === 'compuestos') return { id: 'compuestos', params: {} };
-
-  if (parts[0] === 'recetas') {
-    if (parts[1] === 'nueva') return { id: 'nueva-receta', params: {} };
-    if (parts[1] && parts[2] === 'editar') return { id: 'nueva-receta', params: { id: decodeURIComponent(parts[1]) } };
-    if (parts[1]) return { id: 'detalle-receta', params: { id: decodeURIComponent(parts[1]) } };
-    return { id: 'recetas', params: {} };
-  }
-
-  return { id: 'dashboard', params: {} };
-}
-
-function applyRoute() {
-  const { id, params } = parseRoute();
-  showPage(id, params);
-}
-
-function initRouter() {
-  window.addEventListener('popstate', () => applyRoute());
-}
-
-function navigateTo(id, params = {}) {
-  const path = routePathFor(id, params);
-  history.pushState({ id, params }, '', path);
-  showPage(id, params);
-}
-
-function showPage(id, params = {}) {
+function showPage(id) {
   document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
   document.getElementById('page-' + id).classList.add('active');
   
@@ -826,8 +754,7 @@ function showPage(id, params = {}) {
   if (id === 'insumos') renderInsumos();
   if (id === 'compuestos') renderCompuestos();
   if (id === 'recetas') renderRecetas();
-  if (id === 'nueva-receta') initEditorReceta(params.id);
-  if (id === 'detalle-receta') renderDetalleReceta(params.id);
+  if (id === 'nueva-receta') initEditorReceta();
 
   closeSidebar();
 }
@@ -1351,7 +1278,7 @@ function guardarReceta() {
   if (editandoRecetaId) {
     abrirReceta(finalId);
   } else {
-    navigateTo('recetas');
+    showPage('recetas');
   }
 }
 
@@ -1359,12 +1286,13 @@ function cancelarEditorReceta() {
   if (editandoRecetaId) {
     abrirReceta(editandoRecetaId);
   } else {
-    navigateTo('recetas');
+    showPage('recetas');
   }
 }
 
 function abrirReceta(id) {
-  navigateTo('detalle-receta', { id });
+  showPage('detalle-receta');
+  renderDetalleReceta(id);
 }
 
 function getUnidadInsumo(nombre) {
@@ -1387,7 +1315,8 @@ function renderDetalleReceta(id) {
   // Botón editar
   const btnEditar = document.getElementById('btn-editar-receta');
   btnEditar.onclick = () => {
-    navigateTo('nueva-receta', { id });
+    showPage('nueva-receta');
+    initEditorReceta(id);
   };
 
   // Ingredientes
@@ -1472,7 +1401,7 @@ function eliminarRecetaActual() {
   DB.recetas = DB.recetas.filter(r => r.id !== editandoRecetaId);
   saveData();
   toast('Receta eliminada');
-  navigateTo('recetas');
+  showPage('recetas');
 }
 
 function exportData() {
@@ -1492,9 +1421,9 @@ function importData(event) {
     try {
       const data = JSON.parse(e.target.result);
       if (data.insumos && data.recetas) {
-        DB = normalizeDbState(data);
+        DB = data;
         saveData();
-        applyRoute();
+        showPage('dashboard');
         toast('Datos importados con éxito');
       } else {
         toast('El archivo no tiene el formato correcto');
@@ -1509,11 +1438,7 @@ function importData(event) {
 // ═══════════════════════════════════════════════════════
 // INIT
 // ═══════════════════════════════════════════════════════
-(async () => {
-  await initData();
-  initRouter();
-  applyRoute();
-})();
+initData();
 </script>
 </body>
 </html>
